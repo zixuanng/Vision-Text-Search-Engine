@@ -1,0 +1,5 @@
+{
+  "name": "Vision-Text Search Engine",
+  "description": "A cross-modal retrieval engine allowing users to search assets by text or image, and analyze visual content using Gemini 3 Pro and Search Grounding.",
+  "requestFramePermissions": []
+}
